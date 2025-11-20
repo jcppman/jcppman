@@ -12,12 +12,6 @@
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
 
-## 🔍 Current Focus
-
-🚀 Looking for **remote-first frontend roles** in creative tech, music tech, or education tools.
-
-🧪 Meanwhile, I’m building **Kurasu Manta** – a personalized AI companion for Japanese learners, combining structured lessons with generative content.
-
 ## 🤝 Who I Am in a Team
 
 - **Seasoned Frontend Architect** – I build from the ground up, structure codebases, and create tooling for scale.
